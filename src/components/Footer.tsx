@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2 group">
-              <div className="relative h-10 w-10 overflow-hidden rounded-full bg-white p-1 border-2 border-white/20 transition-colors group-hover:border-secondary">
+              <div className="relative h-10 w-10 overflow-hidden rounded-full bg-white p-1 border-2 border-white transition-colors group-hover:border-secondary">
                 <Image 
                   src="/logo1.jpeg" 
                   alt="Coastal Timber Logo" 
