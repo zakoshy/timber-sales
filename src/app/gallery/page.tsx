@@ -1,52 +1,86 @@
 
 import Image from "next/image"
+import Link from "next/link"
+import { MessageCircle } from "lucide-react"
+import { Button } from "@/components/ui/button"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
 
 export default function GalleryPage() {
-  const galleryImages = [
-    ...PlaceHolderImages,
-    { id: "g1", description: "Large cypress beams", imageUrl: "https://picsum.photos/seed/g1/600/400", imageHint: "cypress beams" },
-    { id: "g2", description: "Mahogany planks collection", imageUrl: "https://picsum.photos/seed/g2/600/400", imageHint: "mahogany wood" },
-    { id: "g3", description: "Treated fence posts", imageUrl: "https://picsum.photos/seed/g3/600/400", imageHint: "fence posts" },
-    { id: "g4", description: "Construction frame timber", imageUrl: "https://picsum.photos/seed/g4/600/400", imageHint: "wood framing" },
-    { id: "g5", description: "Eucalyptus logs", imageUrl: "https://picsum.photos/seed/g5/600/400", imageHint: "eucalyptus" },
-    { id: "g6", description: "Finished floor planks", imageUrl: "https://picsum.photos/seed/g6/600/400", imageHint: "floor planks" },
+  const timberProducts = [
+    { id: "cypress-timber", title: "Cypress Beams", category: "Structural" },
+    { id: "mahogany-timber", title: "Mahogany Planks", category: "Furniture Grade" },
+    { id: "cedar-timber", title: "Cedar Wood", category: "Outdoor/Durable" },
+    { id: "pine-timber", title: "Pine Softwood", category: "General Construction" },
+    { id: "eucalyptus-poles", title: "Eucalyptus Poles", category: "Fencing/Posts" },
+    { id: "teak-timber", title: "Teak Planks", category: "Flooring/Premium" },
+    { id: "timber-planks", title: "Mixed Softwood", category: "Construction" },
+    { id: "construction-timber", title: "Roofing Joists", category: "Roofing" },
+    { id: "wood-texture", title: "Finished Hardwood", category: "Interior" },
   ]
+
+  const galleryItems = timberProducts.map(item => {
+    const imgData = PlaceHolderImages.find(img => img.id === item.id)
+    return {
+      ...item,
+      imageUrl: imgData?.imageUrl || `https://picsum.photos/seed/${item.id}/600/400`,
+      description: imgData?.description || "High quality timber product",
+      imageHint: imgData?.imageHint || "timber wood"
+    }
+  })
 
   return (
     <div className="flex flex-col gap-16 py-12">
       <section className="container mx-auto px-4 md:px-6">
         <div className="max-w-3xl mb-12">
           <h1 className="font-headline text-4xl font-extrabold text-primary mb-4">Product Gallery</h1>
-          <p className="text-xl text-muted-foreground">Browse our selection of premium timber products and recent construction supply projects in Mombasa.</p>
+          <p className="text-xl text-muted-foreground">Browse our specific timber types available for purchase. Click "Inquire" to get a quote via WhatsApp for any product.</p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {galleryImages.map((img, idx) => (
-            <div key={idx} className="group relative aspect-square overflow-hidden rounded-2xl bg-muted shadow-sm hover:shadow-xl transition-all duration-300">
-              <Image
-                src={img.imageUrl}
-                alt={img.description}
-                fill
-                className="object-cover transition-transform duration-500 group-hover:scale-110"
-                data-ai-hint={img.imageHint}
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                <p className="text-white font-medium text-lg">{img.description}</p>
-                <p className="text-white/60 text-sm">Coastal Timber Supply Quality</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {galleryItems.map((item, idx) => (
+            <div key={idx} className="group flex flex-col bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-border/50">
+              <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+                <Image
+                  src={item.imageUrl}
+                  alt={item.title}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  data-ai-hint={item.imageHint}
+                />
+                <div className="absolute top-4 left-4">
+                  <span className="bg-secondary text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                    {item.category}
+                  </span>
+                </div>
+              </div>
+              <div className="p-6 flex flex-col flex-grow">
+                <h3 className="font-headline text-xl font-bold text-primary mb-2">{item.title}</h3>
+                <p className="text-muted-foreground text-sm mb-6 flex-grow">{item.description}</p>
+                <Button asChild className="w-full bg-secondary hover:bg-secondary/90 group/btn">
+                  <Link 
+                    href={`https://wa.me/254700000000?text=Hello%20Coastal%20Timber%2C%20I%20am%20inquiring%20about%20the%20${encodeURIComponent(item.title)}%20shown%20in%20your%20gallery.`}
+                    target="_blank"
+                    className="flex items-center justify-center gap-2"
+                  >
+                    <MessageCircle className="h-4 w-4" />
+                    Inquire via WhatsApp
+                  </Link>
+                </Button>
               </div>
             </div>
           ))}
         </div>
       </section>
 
-      <section className="bg-accent/20 py-16">
+      <section className="bg-primary text-primary-foreground py-16">
         <div className="container mx-auto px-4 md:px-6 text-center">
-          <p className="text-primary font-semibold mb-2">Visit Our Yard</p>
-          <h2 className="font-headline text-3xl font-bold mb-8">See Our Full Inventory in Person</h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto mb-8">
-            Our digital gallery only shows a fraction of our stock. We have hundreds of logs and planks available at our main yard in Mikindani, Mombasa.
+          <h2 className="font-headline text-3xl font-bold mb-6">Can't find what you need?</h2>
+          <p className="text-primary-foreground/70 max-w-2xl mx-auto mb-10 text-lg">
+            We source custom timber species and cut to your exact specifications. Contact our yard experts directly.
           </p>
+          <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+            <Link href="/location">Contact Our Experts</Link>
+          </Button>
         </div>
       </section>
     </div>

@@ -1,6 +1,7 @@
 
 import Link from "next/link"
-import { TreeDeciduous, Mail, Phone, MapPin, Facebook, Instagram, Twitter } from "lucide-react"
+import Image from "next/image"
+import { Mail, Phone, MapPin, Facebook, Instagram, Twitter } from "lucide-react"
 
 export function Footer() {
   return (
@@ -9,7 +10,14 @@ export function Footer() {
         <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <TreeDeciduous className="h-6 w-6 text-secondary" />
+              <div className="relative h-8 w-8 overflow-hidden rounded bg-white p-0.5">
+                <Image 
+                  src="/logo.png" 
+                  alt="Coastal Timber Logo" 
+                  fill 
+                  className="object-contain"
+                />
+              </div>
               <span className="font-headline font-bold text-lg tracking-tight">Coastal Timber</span>
             </Link>
             <p className="text-sm text-primary-foreground/70 leading-relaxed">

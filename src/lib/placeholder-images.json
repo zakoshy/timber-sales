@@ -35,6 +35,42 @@
       "description": "Mombasa port and coastal view",
       "imageUrl": "https://picsum.photos/seed/mombasa/1200/600",
       "imageHint": "mombasa coast"
+    },
+    {
+      "id": "cypress-timber",
+      "description": "High-grade Cypress structural timber for roofing",
+      "imageUrl": "https://picsum.photos/seed/cypress/600/400",
+      "imageHint": "cypress wood"
+    },
+    {
+      "id": "mahogany-timber",
+      "description": "Premium Mahogany planks for high-end furniture",
+      "imageUrl": "https://picsum.photos/seed/mahogany/600/400",
+      "imageHint": "mahogany planks"
+    },
+    {
+      "id": "cedar-timber",
+      "description": "Durable Cedar wood for outdoor and decking use",
+      "imageUrl": "https://picsum.photos/seed/cedar/600/400",
+      "imageHint": "cedar timber"
+    },
+    {
+      "id": "pine-timber",
+      "description": "Versatile Pine softwood for general building",
+      "imageUrl": "https://picsum.photos/seed/pine/600/400",
+      "imageHint": "pine timber"
+    },
+    {
+      "id": "eucalyptus-poles",
+      "description": "Strong Eucalyptus poles for fencing and construction posts",
+      "imageUrl": "https://picsum.photos/seed/eucalyptus/600/400",
+      "imageHint": "wood poles"
+    },
+    {
+      "id": "teak-timber",
+      "description": "Elegant Teak wood for high-end flooring and yacht builds",
+      "imageUrl": "https://picsum.photos/seed/teak/600/400",
+      "imageHint": "teak wood"
     }
   ]
 }

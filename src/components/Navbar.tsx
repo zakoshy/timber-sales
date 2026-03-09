@@ -2,8 +2,9 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import { usePathname } from "next/navigation"
-import { Menu, X, TreeDeciduous } from "lucide-react"
+import { Menu, X } from "lucide-react"
 import { useState } from "react"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
@@ -25,7 +26,14 @@ export function Navbar() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex h-16 items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <TreeDeciduous className="h-8 w-8 text-primary" />
+            <div className="relative h-10 w-10 overflow-hidden rounded bg-white p-0.5">
+              <Image 
+                src="/logo.png" 
+                alt="Coastal Timber Logo" 
+                fill 
+                className="object-contain"
+              />
+            </div>
             <span className="font-headline font-bold text-xl text-primary tracking-tight">Coastal Timber</span>
           </Link>
 
