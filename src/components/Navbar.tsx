@@ -1,4 +1,3 @@
-
 "use client"
 
 import Link from "next/link"
@@ -28,10 +27,11 @@ export function Navbar() {
           <Link href="/" className="flex items-center gap-2">
             <div className="relative h-10 w-10 overflow-hidden rounded bg-white p-0.5">
               <Image 
-                src="/logo.png" 
+                src="/logo1.jpeg" 
                 alt="Coastal Timber Logo" 
                 fill 
                 className="object-contain"
+                priority
               />
             </div>
             <span className="font-headline font-bold text-xl text-primary tracking-tight">Coastal Timber</span>

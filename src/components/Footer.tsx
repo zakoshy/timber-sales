@@ -1,4 +1,3 @@
-
 import Link from "next/link"
 import Image from "next/image"
 import { Mail, Phone, MapPin, Facebook, Instagram, Twitter } from "lucide-react"
@@ -12,7 +11,7 @@ export function Footer() {
             <Link href="/" className="flex items-center gap-2">
               <div className="relative h-8 w-8 overflow-hidden rounded bg-white p-0.5">
                 <Image 
-                  src="/logo.png" 
+                  src="/logo1.jpeg" 
                   alt="Coastal Timber Logo" 
                   fill 
                   className="object-contain"
