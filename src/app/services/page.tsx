@@ -1,4 +1,3 @@
-
 import Image from "next/image"
 import Link from "next/link"
 import { Check, ArrowRight } from "lucide-react"
@@ -67,7 +66,7 @@ export default function ServicesPage() {
                   </ul>
                   <div className="pt-4">
                     <Button asChild className="group">
-                      <Link href="https://wa.me/254700000000?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20services" target="_blank">
+                      <Link href="https://wa.me/254741157757?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20services" target="_blank">
                         Request Quote <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                       </Link>
                     </Button>

@@ -1,4 +1,3 @@
-
 import type { Metadata } from 'next';
 import './globals.css';
 import { Navbar } from '@/components/Navbar';
@@ -41,7 +40,7 @@ export default function RootLayout({
       "addressLocality": "Mombasa",
       "addressCountry": "KE"
     },
-    "telephone": "+254700000000",
+    "telephone": "+254741157757",
     "url": "https://coastaltimber.co.ke",
     "openingHours": "Mo-Sa 08:00-18:00"
   };

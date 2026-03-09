@@ -1,4 +1,3 @@
-
 import Image from "next/image"
 import Link from "next/link"
 import { CheckCircle2, Truck, Ruler, Hammer, Star } from "lucide-react"
@@ -151,7 +150,7 @@ export default function Home() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Button asChild size="lg" className="bg-secondary text-white px-8">
-              <Link href="https://wa.me/254700000000?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20timber%20products" target="_blank">
+              <Link href="https://wa.me/254741157757?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20timber%20products" target="_blank">
                 WhatsApp Inquiry
               </Link>
             </Button>

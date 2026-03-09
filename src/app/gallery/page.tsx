@@ -1,4 +1,3 @@
-
 import Image from "next/image"
 import Link from "next/link"
 import { MessageCircle } from "lucide-react"
@@ -58,7 +57,7 @@ export default function GalleryPage() {
                 <p className="text-muted-foreground text-sm mb-6 flex-grow">{item.description}</p>
                 <Button asChild className="w-full bg-secondary hover:bg-secondary/90 group/btn">
                   <Link 
-                    href={`https://wa.me/254700000000?text=Hello%20Coastal%20Timber%2C%20I%20am%20inquiring%20about%20the%20${encodeURIComponent(item.title)}%20shown%20in%20your%20gallery.`}
+                    href={`https://wa.me/254741157757?text=Hello%20Coastal%20Timber%2C%20I%20am%20inquiring%20about%20the%20${encodeURIComponent(item.title)}%20shown%20in%20your%20gallery.`}
                     target="_blank"
                     className="flex items-center justify-center gap-2"
                   >

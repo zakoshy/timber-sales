@@ -52,7 +52,7 @@ export function Navbar() {
               </Link>
             ))}
             <Button asChild variant="default" size="sm">
-              <Link href="https://wa.me/254700000000?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20timber%20products" target="_blank">
+              <Link href="https://wa.me/254741157757?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20timber%20products" target="_blank">
                 Inquire Now
               </Link>
             </Button>
@@ -87,7 +87,7 @@ export function Navbar() {
               </Link>
             ))}
             <Button asChild className="w-full">
-              <Link href="https://wa.me/254700000000?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20timber%20products" target="_blank">
+              <Link href="https://wa.me/254741157757?text=Hello%20I%20would%20like%20to%20inquire%20about%20your%20timber%20products" target="_blank">
                 WhatsApp Inquiry
               </Link>
             </Button>

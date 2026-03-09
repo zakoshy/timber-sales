@@ -1,10 +1,9 @@
-
 "use client"
 
 import Link from "next/link"
 
 export function WhatsAppButton() {
-  const phoneNumber = "254700000000"
+  const phoneNumber = "254741157757"
   const message = "Hello, I would like to inquire about your timber products."
   const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
 

@@ -30,8 +30,8 @@ export default function LocationPage() {
                   <Phone className="h-6 w-6" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg text-primary">Phone Numbers</h3>
-                  <p className="text-muted-foreground">+254 700 000 000 / +254 711 222 333</p>
+                  <h3 className="font-bold text-lg text-primary">Phone Number</h3>
+                  <p className="text-muted-foreground">+254 741 157 757</p>
                 </div>
               </div>
               <div className="flex gap-4">
