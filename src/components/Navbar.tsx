@@ -24,13 +24,13 @@ export function Navbar() {
     <nav className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 border-b shadow-sm">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex h-16 items-center justify-between">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="relative h-10 w-10 overflow-hidden rounded bg-white p-0.5">
+          <Link href="/" className="flex items-center gap-2 group">
+            <div className="relative h-10 w-10 overflow-hidden rounded-full bg-white p-1 border-2 border-primary transition-transform group-hover:scale-105">
               <Image 
                 src="/logo1.jpeg" 
                 alt="Coastal Timber Logo" 
                 fill 
-                className="object-contain"
+                className="object-contain rounded-full"
                 priority
               />
             </div>

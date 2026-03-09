@@ -1,5 +1,5 @@
-
-import { MapPin, Phone, Mail, Clock, Send } from "lucide-react"
+import Link from "next/link"
+import { MapPin, Phone, Mail, Clock, Send, Navigation } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -84,8 +84,8 @@ export default function LocationPage() {
             </div>
           </div>
 
-          <div className="h-full min-h-[500px] w-full rounded-2xl overflow-hidden shadow-lg border">
-            {/* Google Maps Embed placeholder - Using an iframe with a representative Mombasa coordinate */}
+          <div className="relative h-full min-h-[500px] w-full rounded-2xl overflow-hidden shadow-lg border group">
+            {/* Google Maps Embed */}
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15919.141757827057!2d39.6644026!3d-4.0434771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1840130f6556f8f7%3A0x7d65608b4976766d!2sMombasa!5e0!3m2!1sen!2ske!4v1700000000000!5m2!1sen!2ske"
               width="100%"
@@ -95,7 +95,22 @@ export default function LocationPage() {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               title="Coastal Timber Supply Location"
+              className="grayscale-[0.2] contrast-[1.1]"
             ></iframe>
+            
+            {/* Get Directions Button Overlay */}
+            <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-[calc(100%-3rem)] max-w-xs transition-transform duration-300 group-hover:scale-105">
+              <Button asChild size="lg" className="w-full bg-white text-primary hover:bg-white/90 shadow-2xl border-2 border-primary/10 font-bold group/dir">
+                <Link 
+                  href="https://www.google.com/maps/dir/?api=1&destination=-4.0434771,39.6644026" 
+                  target="_blank"
+                  className="flex items-center justify-center gap-2"
+                >
+                  <Navigation className="h-5 w-5 text-secondary group-hover/dir:animate-pulse" />
+                  Get Directions
+                </Link>
+              </Button>
+            </div>
           </div>
         </div>
       </section>

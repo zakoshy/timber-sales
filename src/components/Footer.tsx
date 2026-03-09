@@ -8,13 +8,13 @@ export function Footer() {
       <div className="container mx-auto px-4 py-12 md:px-6">
         <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
           <div className="space-y-4">
-            <Link href="/" className="flex items-center gap-2">
-              <div className="relative h-8 w-8 overflow-hidden rounded bg-white p-0.5">
+            <Link href="/" className="flex items-center gap-2 group">
+              <div className="relative h-10 w-10 overflow-hidden rounded-full bg-white p-1 border-2 border-white/20 transition-colors group-hover:border-secondary">
                 <Image 
                   src="/logo1.jpeg" 
                   alt="Coastal Timber Logo" 
                   fill 
-                  className="object-contain"
+                  className="object-contain rounded-full"
                 />
               </div>
               <span className="font-headline font-bold text-lg tracking-tight">Coastal Timber</span>
