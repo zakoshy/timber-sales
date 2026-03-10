@@ -1,3 +1,4 @@
+
 import Image from "next/image"
 import Link from "next/link"
 import { MessageCircle } from "lucide-react"
@@ -22,7 +23,7 @@ export default function GalleryPage() {
     return {
       ...item,
       imageUrl: imgData?.imageUrl || `https://picsum.photos/seed/${item.id}/600/400`,
-      description: imgData?.description || "High quality timber product",
+      description: imgData?.description || "High quality timber product available for order.",
       imageHint: imgData?.imageHint || "timber wood"
     }
   })
@@ -32,7 +33,7 @@ export default function GalleryPage() {
       <section className="container mx-auto px-4 md:px-6">
         <div className="max-w-3xl mb-12">
           <h1 className="font-headline text-4xl font-extrabold text-primary mb-4">Product Gallery</h1>
-          <p className="text-xl text-muted-foreground">Browse our specific timber types available for purchase. Click "Inquire" to get a quote via WhatsApp for any product.</p>
+          <p className="text-xl text-muted-foreground">Select a specific timber type to inquire about pricing and availability. We supply high-grade materials across Mombasa.</p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -73,9 +74,9 @@ export default function GalleryPage() {
 
       <section className="bg-primary text-primary-foreground py-16">
         <div className="container mx-auto px-4 md:px-6 text-center">
-          <h2 className="font-headline text-3xl font-bold mb-6">Can't find what you need?</h2>
+          <h2 className="font-headline text-3xl font-bold mb-6">Custom Cutting Services</h2>
           <p className="text-primary-foreground/70 max-w-2xl mx-auto mb-10 text-lg">
-            We source custom timber species and cut to your exact specifications. Contact our yard experts directly.
+            Beyond standard sizes, we offer precision cutting for any timber type in our gallery. Visit our yard for a live consultation.
           </p>
           <Button asChild size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
             <Link href="/location">Contact Our Experts</Link>
