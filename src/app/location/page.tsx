@@ -62,11 +62,11 @@ export default function LocationPage() {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <label className="text-sm font-medium">Name</label>
-                    <Input placeholder="John Doe" />
+                    <Input placeholder="Edwin Kimani" />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-medium">Email</label>
-                    <Input placeholder="john@example.com" type="email" />
+                    <Input placeholder="edwin@gmail.com" type="email" />
                   </div>
                 </div>
                 <div className="space-y-2">
