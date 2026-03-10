@@ -5,18 +5,18 @@
       "id": "hero-timber",
       "description": "High quality timber stacks in a yard",
       "imageUrl": "https://picsum.photos/seed/timber1/1200/800",
-      "imageHint": "timber wood"
+      "imageHint": "timber yard"
     },
     {
       "id": "timber-planks",
       "description": "Stacked wooden planks ready for construction",
-      "imageUrl": "https://picsum.photos/seed/timber2/800/600",
+      "imageUrl": "/mixed.jpg",
       "imageHint": "wooden planks"
     },
     {
       "id": "construction-timber",
       "description": "Construction site with timber beams",
-      "imageUrl": "https://picsum.photos/seed/timber3/800/600",
+      "imageUrl": "/roofing.jpg",
       "imageHint": "construction wood"
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": "wood-texture",
       "description": "Close up of wood grain texture",
-      "imageUrl": "https://picsum.photos/seed/timber5/800/600",
+      "imageUrl": "/finished.jpg",
       "imageHint": "wood grain"
     },
     {
@@ -40,37 +40,37 @@
     {
       "id": "cypress-timber",
       "description": "High-grade Cypress structural timber",
-      "imageUrl": "https://picsum.photos/seed/cypress/600/400",
+      "imageUrl": "/cypress.jpg",
       "imageHint": "cypress wood"
     },
     {
       "id": "mahogany-timber",
       "description": "Premium Mahogany planks for furniture",
-      "imageUrl": "https://picsum.photos/seed/mahogany/600/400",
+      "imageUrl": "/mahogany.jpg",
       "imageHint": "mahogany planks"
     },
     {
       "id": "cedar-timber",
       "description": "Durable Cedar wood for outdoor use",
-      "imageUrl": "https://picsum.photos/seed/cedar/600/400",
+      "imageUrl": "/cedar.jpg",
       "imageHint": "cedar timber"
     },
     {
       "id": "pine-timber",
       "description": "Versatile Pine softwood for general building",
-      "imageUrl": "https://picsum.photos/seed/pine/600/400",
+      "imageUrl": "/pine.jpg",
       "imageHint": "pine timber"
     },
     {
       "id": "eucalyptus-poles",
       "description": "Strong Eucalyptus poles for fencing and construction",
-      "imageUrl": "https://picsum.photos/seed/eucalyptus/600/400",
+      "imageUrl": "/pole.jpg",
       "imageHint": "wood poles"
     },
     {
       "id": "teak-timber",
       "description": "Elegant Teak wood for high-end flooring",
-      "imageUrl": "https://picsum.photos/seed/teak/600/400",
+      "imageUrl": "/teak.jpg",
       "imageHint": "teak wood"
     }
   ]
